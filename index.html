@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Treasure Hunt - Adventure Awaits!</title>
+    <meta name="description" content="Join the funniest treasure hunt adventure!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Mobile-friendly and fun adjustments specific to index.html */
+        .welcome-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .fun-character {
+            width: 150px;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite ease-in-out;
+            position: relative;
+            z-index: 10;
+        }
+
+        .speech-bubble {
+            background: #fff;
+            border-radius: 20px;
+            padding: 15px 25px;
+            position: relative;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            animation: float 3s infinite ease-in-out;
+            font-family: 'Playfair Display', serif;
+            color: #8b6f47;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 10px 10px 0;
+            border-style: solid;
+            border-color: #fff transparent;
+            display: block;
+            width: 0;
+        }
+
+        .playful-title {
+            font-size: 3rem;
+            color: #8b6f47;
+            text-shadow: 2px 2px 0px #f4d03f;
+            margin: 10px 0;
+            animation: wiggle 3s infinite ease-in-out;
+        }
+
+        .start-btn-fun {
+            background: linear-gradient(45deg, #FF6B6B, #FFD93D);
+            border: none;
+            padding: 20px 50px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            color: white;
+            font-weight: 800;
+            box-shadow: 0 10px 25px rgba(255, 107, 107, 0.4);
+            cursor: pointer;
+            transition: transform 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        .start-btn-fun:active {
+            transform: scale(0.95);
+        }
+
+        /* Floating Emojis */
+        .floating-emoji {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.6;
+            animation: floatAround 10s infinite linear;
+            z-index: 1;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes wiggle {
+
+            0%,
+            100% {
+                transform: rotate(-3deg);
+            }
+
+            50% {
+                transform: rotate(3deg);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes floatAround {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            50% {
+                transform: translate(20px, 20px) rotate(180deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(360deg);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .playful-title {
+                font-size: 2.5rem;
+            }
+
+            .fun-character {
+                width: 120px;
+            }
+
+            .start-btn-fun {
+                padding: 15px 40px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <div class="welcome-container">
+        <!-- Floating Emojis -->
+        <div class="floating-emoji" style="top: 10%; left: 10%; animation-delay: 0s;">🦜</div>
+        <div class="floating-emoji" style="top: 20%; right: 15%; animation-delay: 2s;">🌴</div>
+        <div class="floating-emoji" style="bottom: 15%; left: 20%; animation-delay: 4s;">🏴‍☠️</div>
+        <div class="floating-emoji" style="bottom: 25%; right: 5%; animation-delay: 1s;">💎</div>
+        <div class="floating-emoji" style="top: 50%; left: 5%; animation-delay: 3s;">🗺️</div>
+
+        <div class="speech-bubble">Are you ready to find the treasure? 💰</div>
+
+        <img src="men.gif" alt="Funny Explorer" class="fun-character">
+
+        <h1 class="playful-title">Treasure Hunt!</h1>
+        <p style="font-size: 1.2rem; color: #5d4037; margin-bottom: 30px;">Embark on the silliest adventure ever!</p>
+
+        <a href="game.html" class="start-btn-fun">LET'S GO! 🚀</a>
+    </div>
+</body>
+
+</html>

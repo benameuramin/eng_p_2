@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treasure Hunt - The Adventure Begins</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen active">
+            <div class="game-layout">
+                <div class="game-main">
+                    <div class="game-header">
+                        <div class="score-display">
+                            <div class="score-label">Score</div>
+                            <div id="score" class="score-value">0</div>
+                        </div>
+                        <div class="question-counter">
+                            Question <span id="current-question">1</span> / 10
+                        </div>
+                    </div>
+
+                    <div class="question-container">
+                        <!-- Animated Character -->
+                        <div class="character-animation">
+                            <img src="men.gif" alt="Explorer">
+                        </div>
+                        <h2 id="question-text" class="question-text"></h2>
+                        <div id="answers-container" class="answers-container"></div>
+                    </div>
+                </div>
+
+                <div class="progress-sidebar">
+                    <div class="progress-label">Score</div>
+                    <div class="progress-bar-container">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                    <div class="progress-markers">
+                       <!--  <div class="marker" data-question="10">💰</div>
+                        <div class="marker" data-question="9">💎</div>
+                        <div class="marker" data-question="8">💎</div>
+                        <div class="marker" data-question="7">💎</div>
+                        <div class="marker" data-question="6">💎</div>
+                        <div class="marker" data-question="5">💎</div>
+                        <div class="marker" data-question="4">💎</div>
+                        <div class="marker" data-question="3">💎</div>
+                        <div class="marker" data-question="2">💎</div>
+                        <div class="marker" data-question="1">💎</div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Winner Screen -->
+        <div id="winner-screen" class="screen">
+            <div class="winner-content">
+
+                <div class="trophy-icon">
+                    <img src="clap.gif" alt="Winner Celebration">
+                </div>
+                <h1 class="winner-title">We have a winner here !! </h1>
+                <div class="final-score">
+                    <div class="final-score-label">Total Treasures</div>
+                    <div class="final-score-value">100</div>
+                </div>
+                <p class="winner-message">You've discovered all the hidden treasures! 🗺️✨</p>
+
+                <button id="play-again-winner" class="btn btn-primary" onclick="window.location.href='index.html'">New Quest</button>
+            </div>
+
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <div class="gameover-content">
+                <div class="gameover-icon">🗺️</div>
+                <h1 class="gameover-title">Lost on the Map!</h1>
+                <p class="gameover-message">Oops! That wasn't the right path. Let's search again!</p>
+                <div class="final-score">
+                    <div class="final-score-label">Last Progression </div>
+                    <div id="reached-score" class="final-score-value">0</div>
+                    <div class="final-score-label">points</div>
+                </div>
+                <button id="play-again-gameover" class="btn btn-primary">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
