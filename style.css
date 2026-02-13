@@ -494,7 +494,20 @@ body {
 }
 
 .trophy-icon {
-    font-size: 150px;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trophy-icon img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+    /* Optional: adds nice rounded corners if desired */
     filter: drop-shadow(0 10px 40px rgba(255, 215, 0, 0.5));
 }
 
